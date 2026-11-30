@@ -1,8 +1,9 @@
-# Elite 1.8.0
+# Elite 1.8.1
 
-- Banco e titular em campos separados, lado a lado no cadastro e edição.
-- Identificação de bancos com logos incluídos no aplicativo.
-- Engrenagem ao lado de Exportar para escolher os grupos visíveis sem perder marcações.
-- Janela de atualização com atualização da versão web e instalador integrado no Windows.
+- Corrigida a página Windows: código do atualizador era inserido dentro do relatório, quebrando o layout e os controles.
+- Verificação automática e botão de atualização disponíveis antes do login, com janela visível na tela de acesso.
+- Senha incorreta não limpa os campos. Memorizar e-mail é independente de Manter conectado. A senha nunca é salva pelo aplicativo.
+- Atualização integrada substitui o executável e reabre o aplicativo. Arquivos antigos e temporários gerenciados pelo atualizador são limpos na abertura da nova versão; arquivos em uso ficam para a próxima abertura. Dados e arquivos pessoais são preservados.
+- Testada também a página gerada pelo código nativo, além de login, sessões, permissões e sincronização.
 
-Instale a versão 1.8.0 uma vez para habilitar o atualizador integrado. Nas próximas versões, o aplicativo baixa, verifica e instala a atualização a partir da janela, preservando seus dados. O Windows pode pedir confirmação para abrir o aplicativo. A atualização exige conexão e sincronização concluída.
+Instale a 1.8.1 uma vez se estiver usando a página Windows quebrada da 1.8.0. Nas próximas versões, use Atualizar agora. O Windows pode pedir confirmação para abrir o Elite. Arquivos que você baixou manualmente em Downloads não são apagados automaticamente.
