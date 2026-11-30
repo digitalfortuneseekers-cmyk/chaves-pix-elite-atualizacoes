@@ -1,10 +1,12 @@
-# Elite 1.10.0 — Tutorial e novidades
+# Elite 1.10.1
 
-- Tutorial no primeiro acesso por usuário neste aparelho, após login e liberação da key. Etapas mostram somente as funções autorizadas.
-- Voltar, Próximo, Concluir e Pular tutorial; progresso salvo e retomada quando necessário. O guia não grava registros financeiros.
-- Ajuda reabre o tutorial. Novidades no rodapé apresenta o histórico das mudanças.
-- Após atualizar, o resumo das novidades aparece uma vez neste aparelho, mesmo para quem pulou o tutorial. Usuários existentes sem histórico veem primeiro esse resumo.
-- Publicações futuras exigem novidades preenchidas e podem incluir passos para explicar funções novas.
-- Incluídas 29 marcas bancárias: 99Pay, InfinitePay (aceita Infinity), Stone, RecargaPay, Next, Sofisa, BMG, PAN, Digio e as anteriores.
+- Evolução financeira com valores em reais no eixo, saldo inicial, saldo final, variação e consulta do saldo ao selecionar os pontos.
+- Modal de edição e movimentação mostra saldos de conta corrente, poupança, investimento e total do banco.
+- Ajustar saldo da conta permite saldo zero ou negativo, exige motivo e registra a diferença no extrato com valor anterior, novo valor, usuário e horário. Não altera lançamentos anteriores nem contabiliza o ajuste como receita ou despesa.
+- Valores e campos de ajuste respeitam o olho de privacidade. Mostre os saldos explicitamente para conferir e ajustar.
+- Ícone do Efí Bank incorporado, reconhecendo Efí, Efi Bank, Efipay e Gerencianet. Catálogo de 30 marcas.
+- Tutorial e novidades atualizados.
 
-Testados primeiro acesso, pular/concluir/retomar, atualizações, ajuda manual, permissões, key, navegação móvel e ausência de escrita financeira. Build Windows utiliza o lançador estável já publicado. A correção da fixação na barra de tarefas continua em revisão separada e não está incluída nesta versão.
+Testados cálculos em centavos, conta separada, zero/negativo, saldo alterado durante a edição, confirmação repetida, auditoria, resultados financeiros, privacidade e imagem do Efí. Os saldos atuais consideram movimentações até hoje; registros futuros não compõem o saldo disponível.
+
+Mantém o lançador Windows estável. A correção da fixação na barra de tarefas permanece em revisão separada.
