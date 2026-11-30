@@ -1,10 +1,8 @@
-# Elite 1.7.0
+# Elite 1.8.0
 
-- Aviso de nova versão durante o uso, com consulta a cada minuto e ao voltar para a tela.
-- Aviso com novidades e ação de atualização, sem recarregamento automático nem interrupção dos lançamentos.
-- No navegador, a ação carrega a nova versão web. No Windows, oferece o executável oficial.
-- Cadastro de várias chaves Pix para o mesmo banco em uma única operação.
-- Linhas adicionais com detecção automática do tipo, remoção e validação de duplicidades.
-- O limite de cinco chaves por banco é mantido. Todas as linhas são validadas antes do salvamento conjunto.
+- Banco e titular em campos separados, lado a lado no cadastro e edição.
+- Identificação de bancos com logos incluídos no aplicativo.
+- Engrenagem ao lado de Exportar para escolher os grupos visíveis sem perder marcações.
+- Janela de atualização com atualização da versão web e instalador integrado no Windows.
 
-Atualize o Windows para 1.7.0 para receber as novas verificações durante o uso. Na versão web, recarregue a página uma vez.
+Instale a versão 1.8.0 uma vez para habilitar o atualizador integrado. Nas próximas versões, o aplicativo baixa, verifica e instala a atualização a partir da janela, preservando seus dados. O Windows pode pedir confirmação para abrir o aplicativo. A atualização exige conexão e sincronização concluída.
