@@ -1,9 +1,8 @@
-# Elite 1.8.1
+# Elite 1.9.0
 
-- Corrigida a página Windows: código do atualizador era inserido dentro do relatório, quebrando o layout e os controles.
-- Verificação automática e botão de atualização disponíveis antes do login, com janela visível na tela de acesso.
-- Senha incorreta não limpa os campos. Memorizar e-mail é independente de Manter conectado. A senha nunca é salva pelo aplicativo.
-- Atualização integrada substitui o executável e reabre o aplicativo. Arquivos antigos e temporários gerenciados pelo atualizador são limpos na abertura da nova versão; arquivos em uso ficam para a próxima abertura. Dados e arquivos pessoais são preservados.
-- Testada também a página gerada pelo código nativo, além de login, sessões, permissões e sincronização.
+- Olho mantém a preferência por usuário neste aparelho, inclusive ao reabrir o aplicativo. Sem preferência, os saldos começam ocultos. Gráficos e valores dos bancos respeitam a escolha.
+- Pizza por titular somando todas as contas da pessoa, além da pizza por banco. Bancos sem titular ficam em Titular não informado.
+- Evolução financeira com Semana atual, Semana passada, Mês atual, Mês passado, 3 meses e Tudo; filtro adicional por titular. Semanas de domingo a sábado e saldo anterior ao período considerado.
+- Sete bancos por linha no computador e adaptação automática no celular.
 
-Instale a 1.8.1 uma vez se estiver usando a página Windows quebrada da 1.8.0. Nas próximas versões, use Atualizar agora. O Windows pode pedir confirmação para abrir o Elite. Arquivos que você baixou manualmente em Downloads não são apagados automaticamente.
+Testados cálculos em centavos, saldos negativos, transferências, períodos, persistência do olho, agrupamento por titular e as versões web e Windows. Para agrupar bancos antigos por pessoa, preencha o Titular pelo lápis. Na versão Windows 1.8.1 ou posterior, use Verificar atualizações e Atualizar agora.
