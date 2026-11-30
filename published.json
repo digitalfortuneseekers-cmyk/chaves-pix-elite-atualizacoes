@@ -1,7 +1,7 @@
 {
-  "sha256": "5112151bf3fe47b7fc1f2f43d6b9b68e0740a16ea9c08df78a10fb1a377a7d4b",
-  "notes": "# Elite 1.8.0\r\n\r\n- Banco e titular em campos separados, lado a lado no cadastro e edição.\r\n- Identificação de bancos com logos incluídos no aplicativo.\r\n- Engrenagem ao lado de Exportar para escolher os grupos visíveis sem perder marcações.\r\n- Janela de atualização com atualização da versão web e instalador integrado no Windows.\r\n\r\nInstale a versão 1.8.0 uma vez para habilitar o atualizador integrado. Nas próximas versões, o aplicativo baixa, verifica e instala a atualização a partir da janela, preservando seus dados. O Windows pode pedir confirmação para abrir o aplicativo. A atualização exige conexão e sincronização concluída.\r\n",
-  "publishedAt": "2026-11-30T03:05:11Z",
-  "version": "1.8.0",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.8.0/Chaves-Pix-Elite-1.8.0.exe"
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.8.1/Chaves-Pix-Elite-1.8.1.exe",
+  "sha256": "580757aae4ca0e12e243d9062b80a347b4ef2dd87a78bcf1eb6fe5e83ae278e7",
+  "notes": "# Elite 1.8.1\r\n\r\n- Corrigida a página Windows: código do atualizador era inserido dentro do relatório, quebrando o layout e os controles.\r\n- Verificação automática e botão de atualização disponíveis antes do login, com janela visível na tela de acesso.\r\n- Senha incorreta não limpa os campos. Memorizar e-mail é independente de Manter conectado. A senha nunca é salva pelo aplicativo.\r\n- Atualização integrada substitui o executável e reabre o aplicativo. Arquivos antigos e temporários gerenciados pelo atualizador são limpos na abertura da nova versão; arquivos em uso ficam para a próxima abertura. Dados e arquivos pessoais são preservados.\r\n- Testada também a página gerada pelo código nativo, além de login, sessões, permissões e sincronização.\r\n\r\nInstale a 1.8.1 uma vez se estiver usando a página Windows quebrada da 1.8.0. Nas próximas versões, use Atualizar agora. O Windows pode pedir confirmação para abrir o Elite. Arquivos que você baixou manualmente em Downloads não são apagados automaticamente.\r\n",
+  "version": "1.8.1",
+  "publishedAt": "2026-11-30T03:20:52Z"
 }
