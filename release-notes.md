@@ -1,8 +1,10 @@
-# Elite 1.9.0
+# Elite 1.10.0 — Tutorial e novidades
 
-- Olho mantém a preferência por usuário neste aparelho, inclusive ao reabrir o aplicativo. Sem preferência, os saldos começam ocultos. Gráficos e valores dos bancos respeitam a escolha.
-- Pizza por titular somando todas as contas da pessoa, além da pizza por banco. Bancos sem titular ficam em Titular não informado.
-- Evolução financeira com Semana atual, Semana passada, Mês atual, Mês passado, 3 meses e Tudo; filtro adicional por titular. Semanas de domingo a sábado e saldo anterior ao período considerado.
-- Sete bancos por linha no computador e adaptação automática no celular.
+- Tutorial no primeiro acesso por usuário neste aparelho, após login e liberação da key. Etapas mostram somente as funções autorizadas.
+- Voltar, Próximo, Concluir e Pular tutorial; progresso salvo e retomada quando necessário. O guia não grava registros financeiros.
+- Ajuda reabre o tutorial. Novidades no rodapé apresenta o histórico das mudanças.
+- Após atualizar, o resumo das novidades aparece uma vez neste aparelho, mesmo para quem pulou o tutorial. Usuários existentes sem histórico veem primeiro esse resumo.
+- Publicações futuras exigem novidades preenchidas e podem incluir passos para explicar funções novas.
+- Incluídas 29 marcas bancárias: 99Pay, InfinitePay (aceita Infinity), Stone, RecargaPay, Next, Sofisa, BMG, PAN, Digio e as anteriores.
 
-Testados cálculos em centavos, saldos negativos, transferências, períodos, persistência do olho, agrupamento por titular e as versões web e Windows. Para agrupar bancos antigos por pessoa, preencha o Titular pelo lápis. Na versão Windows 1.8.1 ou posterior, use Verificar atualizações e Atualizar agora.
+Testados primeiro acesso, pular/concluir/retomar, atualizações, ajuda manual, permissões, key, navegação móvel e ausência de escrita financeira. Build Windows utiliza o lançador estável já publicado. A correção da fixação na barra de tarefas continua em revisão separada e não está incluída nesta versão.
