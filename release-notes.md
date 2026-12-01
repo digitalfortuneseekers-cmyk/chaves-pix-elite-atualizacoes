@@ -1,8 +1,9 @@
-# Elite 1.11.1
+# Elite 1.11.2
 
-- Windows: ícone flutuante ao minimizar, sobre as outras janelas e sem interromper a digitação em outros programas.
-- Arraste o ícone para posicioná-lo. A posição fica salva neste computador e é ajustada à tela disponível.
-- Um clique na bolha restaura o Elite. O ícone junto ao relógio também permite abrir o aplicativo e reposicionar a bolha.
-- A janela permanece minimizada na barra de tarefas, mantendo mais uma forma de restaurar o aplicativo.
+- Ao executar a versão Windows, cria ou atualiza os atalhos Elite Financeiro (Windows) na área de trabalho e no menu Iniciar.
+- Os atalhos apontam para a instalação fixa do executável, mantida nas atualizações, com identidade e ícone próprios.
+- Opção Recriar atalhos do Windows no ícone junto ao relógio.
+- Remova o atalho antigo fixado do Edge e fixe o novo acesso Elite Financeiro (Windows) pelo menu Iniciar.
+- Identificação da janela tolera informações adicionais do navegador no título; o rodapé distingue a versão web do aplicativo Windows.
 
-O recurso flutuante é exclusivo do executável Windows. Dados, login e permissões existentes são preservados.
+A bolha flutuante exige o executável Windows em execução. Login, permissões e dados são preservados.
