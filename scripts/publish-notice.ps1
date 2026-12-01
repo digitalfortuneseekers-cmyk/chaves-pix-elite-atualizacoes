@@ -1,23 +1,30 @@
 $ErrorActionPreference = 'Stop'
-$meta = Get-Content release.json -Raw | ConvertFrom-Json
+$meta = Get-Content release.json -Raw -Encoding UTF8 | ConvertFrom-Json
 $repo = $env:CHANNEL_REPOSITORY
-if (!$repo -or $repo -notmatch '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$') { throw 'Repositório inválido.' }
+if (!$repo -or $repo -notmatch '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$') { throw 'Repositorio invalido.' }
+$audience = if ($meta.audience) { $meta.audience } else { 'all' }
+if ($audience -notin @('all','master')) { throw 'Publico de atualizacao invalido.' }
+$publicNotes = Get-Content release-notes.md -Raw -Encoding UTF8
+if (!$publicNotes.Trim()) { throw 'Notas publicas obrigatorias.' }
 $releaseText = gh api ("repos/$repo/releases/tags/v" + $meta.version)
-if ($LASTEXITCODE) { throw 'A Release ainda não está publicada.' }
+if ($LASTEXITCODE) { throw 'A Release ainda nao esta publicada.' }
 $release = $releaseText | ConvertFrom-Json
-if ($release.draft -or $release.prerelease) { throw 'O aviso exige uma versão estável publicada.' }
+if ($release.draft -or $release.prerelease) { throw 'O aviso exige uma versao estavel publicada.' }
 $asset = @($release.assets | Where-Object { $_.name -eq $meta.asset })
-if ($asset.Count -ne 1) { throw 'O executável oficial não foi encontrado.' }
+if ($asset.Count -ne 1) { throw 'Executavel oficial nao encontrado.' }
+if ($asset[0].digest -and $asset[0].digest -ne ('sha256:' + $meta.sha256)) { throw 'Integridade da Release divergente.' }
 $published = @{
     version = $meta.version
-    notes = $release.body
+    audience = $audience
+    publicNotes = $publicNotes
+    notes = $publicNotes
     downloadUrl = $asset[0].browser_download_url
     sha256 = $meta.sha256
     publishedAt = $release.published_at
 }
 $publishedJson = $published | ConvertTo-Json -Depth 6
 $body = @{
-    message = 'Atualizar aviso público para ' + $meta.version
+    message = 'Atualizar aviso publico para ' + $meta.version
     content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($publishedJson))
     branch = 'main'
 }
@@ -26,5 +33,5 @@ if ($LASTEXITCODE -eq 0) { $body.sha = ($existingText | ConvertFrom-Json).sha }
 $requestFile = Join-Path $env:RUNNER_TEMP 'elite-published-notice.json'
 [IO.File]::WriteAllText($requestFile, ($body | ConvertTo-Json -Depth 6), [Text.UTF8Encoding]::new($false))
 gh api ("repos/$repo/contents/published.json") --method PUT --input $requestFile --silent
-if ($LASTEXITCODE) { throw 'Não foi possível publicar o aviso de atualização.' }
-Write-Output ('Aviso público atualizado para ' + $meta.version)
+if ($LASTEXITCODE) { throw 'Nao foi possivel publicar o aviso.' }
+Write-Output ('Aviso atualizado para ' + $meta.version)
