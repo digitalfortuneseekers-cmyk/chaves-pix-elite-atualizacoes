@@ -1,7 +1,9 @@
 {
-  "version": "1.10.1",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.10.1/Chaves-Pix-Elite-1.10.1.exe",
-  "sha256": "3b2c37fccd7f0f290bf1b26551152be15f5cdb27c6518937dee99c687574f0e7",
-  "notes": "# Elite 1.10.1\r\n\r\n- Evolução financeira com valores em reais no eixo, saldo inicial, saldo final, variação e consulta do saldo ao selecionar os pontos.\r\n- Modal de edição e movimentação mostra saldos de conta corrente, poupança, investimento e total do banco.\r\n- Ajustar saldo da conta permite saldo zero ou negativo, exige motivo e registra a diferença no extrato com valor anterior, novo valor, usuário e horário. Não altera lançamentos anteriores nem contabiliza o ajuste como receita ou despesa.\r\n- Valores e campos de ajuste respeitam o olho de privacidade. Mostre os saldos explicitamente para conferir e ajustar.\r\n- Ícone do Efí Bank incorporado, reconhecendo Efí, Efi Bank, Efipay e Gerencianet. Catálogo de 30 marcas.\r\n- Tutorial e novidades atualizados.\r\n\r\nTestados cálculos em centavos, conta separada, zero/negativo, saldo alterado durante a edição, confirmação repetida, auditoria, resultados financeiros, privacidade e imagem do Efí. Os saldos atuais consideram movimentações até hoje; registros futuros não compõem o saldo disponível.\r\n\r\nMantém o lançador Windows estável. A correção da fixação na barra de tarefas permanece em revisão separada.\r\n",
-  "publishedAt": "2026-11-30T19:07:19Z"
+  "version": "1.11.0",
+  "publishedAt": "2026-12-01T00:05:10Z",
+  "notes": "# Elite 1.11.0\r\n\r\nMelhorias na atualização das funções disponíveis para sua conta, preservando os dados existentes.\r\n\r\nContinuam disponíveis o login com key, a sincronização dos dados e a consulta de novidades após atualizar.\r\n",
+  "sha256": "2c0d3d48c1e34b506736b4bc3527ade4a6d0f34ba9d7651c5d9ec6625a2306e3",
+  "audience": "all",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.11.0/Chaves-Pix-Elite-1.11.0.exe",
+  "publicNotes": "# Elite 1.11.0\r\n\r\nMelhorias na atualização das funções disponíveis para sua conta, preservando os dados existentes.\r\n\r\nContinuam disponíveis o login com key, a sincronização dos dados e a consulta de novidades após atualizar.\r\n"
 }
