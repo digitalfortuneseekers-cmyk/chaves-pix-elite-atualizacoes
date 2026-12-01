@@ -1,9 +1,9 @@
 {
-  "version": "1.11.0",
-  "publishedAt": "2026-12-01T00:05:10Z",
-  "notes": "# Elite 1.11.0\r\n\r\nMelhorias na atualização das funções disponíveis para sua conta, preservando os dados existentes.\r\n\r\nContinuam disponíveis o login com key, a sincronização dos dados e a consulta de novidades após atualizar.\r\n",
-  "sha256": "2c0d3d48c1e34b506736b4bc3527ade4a6d0f34ba9d7651c5d9ec6625a2306e3",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.11.1/Chaves-Pix-Elite-1.11.1.exe",
+  "version": "1.11.1",
   "audience": "all",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.11.0/Chaves-Pix-Elite-1.11.0.exe",
-  "publicNotes": "# Elite 1.11.0\r\n\r\nMelhorias na atualização das funções disponíveis para sua conta, preservando os dados existentes.\r\n\r\nContinuam disponíveis o login com key, a sincronização dos dados e a consulta de novidades após atualizar.\r\n"
+  "publicNotes": "# Elite 1.11.1\r\n\r\n- Windows: ícone flutuante ao minimizar, sobre as outras janelas e sem interromper a digitação em outros programas.\r\n- Arraste o ícone para posicioná-lo. A posição fica salva neste computador e é ajustada à tela disponível.\r\n- Um clique na bolha restaura o Elite. O ícone junto ao relógio também permite abrir o aplicativo e reposicionar a bolha.\r\n- A janela permanece minimizada na barra de tarefas, mantendo mais uma forma de restaurar o aplicativo.\r\n\r\nO recurso flutuante é exclusivo do executável Windows. Dados, login e permissões existentes são preservados.\r\n",
+  "notes": "# Elite 1.11.1\r\n\r\n- Windows: ícone flutuante ao minimizar, sobre as outras janelas e sem interromper a digitação em outros programas.\r\n- Arraste o ícone para posicioná-lo. A posição fica salva neste computador e é ajustada à tela disponível.\r\n- Um clique na bolha restaura o Elite. O ícone junto ao relógio também permite abrir o aplicativo e reposicionar a bolha.\r\n- A janela permanece minimizada na barra de tarefas, mantendo mais uma forma de restaurar o aplicativo.\r\n\r\nO recurso flutuante é exclusivo do executável Windows. Dados, login e permissões existentes são preservados.\r\n",
+  "publishedAt": "2026-12-01T00:14:10Z",
+  "sha256": "cd9e0dcf6184fe827e6203bb86770f8101c783c7d13af1e5903cd32d468828a8"
 }
