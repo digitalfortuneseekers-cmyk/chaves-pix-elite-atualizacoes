@@ -1,5 +1,8 @@
-# Elite 1.11.0
+# Elite 1.11.1
 
-Melhorias na atualização das funções disponíveis para sua conta, preservando os dados existentes.
+- Windows: ícone flutuante ao minimizar, sobre as outras janelas e sem interromper a digitação em outros programas.
+- Arraste o ícone para posicioná-lo. A posição fica salva neste computador e é ajustada à tela disponível.
+- Um clique na bolha restaura o Elite. O ícone junto ao relógio também permite abrir o aplicativo e reposicionar a bolha.
+- A janela permanece minimizada na barra de tarefas, mantendo mais uma forma de restaurar o aplicativo.
 
-Continuam disponíveis o login com key, a sincronização dos dados e a consulta de novidades após atualizar.
+O recurso flutuante é exclusivo do executável Windows. Dados, login e permissões existentes são preservados.
