@@ -1,8 +1,8 @@
-# Elite 1.12.0 — Glass
+# Elite 1.12.1 — Colunas e alinhamentos
 
-- Novo acabamento glass no tema escuro: superfícies translúcidas, bordas suaves e detalhes em verde-claro.
-- Login, navegação, bancos, indicadores, tabelas, anotações e modais com visual consistente.
-- Estados de foco, seleção e leitura de valores com contraste preservado.
-- Adaptação ao celular e às preferências de reduzir movimento e transparência.
+- Cartões dos bancos mais uniformes, com nomes e titulares centralizados e ações agrupadas.
+- Grupos das chaves em células alinhadas, com destaque discreto para os selecionados.
+- Indicadores e títulos centralizados; tabelas com datas, situações e ações organizadas e valores monetários alinhados à direita.
+- Responsividade e leitura dos nomes longos revisadas.
 
-Atualização visual. Cadastros, permissões, cálculos, sincronização e controles de saldo permanecem na arquitetura existente.
+Refinamento visual do Elite Glass. Dados, permissões e cálculos preservados.
