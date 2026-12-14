@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-12-14T02:36:58Z",
-  "version": "1.12.1",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.1/Chaves-Pix-Elite-1.12.1.exe",
-  "publicNotes": "# Elite 1.12.1 — Colunas e alinhamentos\r\n\r\n- Cartões dos bancos mais uniformes, com nomes e titulares centralizados e ações agrupadas.\r\n- Grupos das chaves em células alinhadas, com destaque discreto para os selecionados.\r\n- Indicadores e títulos centralizados; tabelas com datas, situações e ações organizadas e valores monetários alinhados à direita.\r\n- Responsividade e leitura dos nomes longos revisadas.\r\n\r\nRefinamento visual do Elite Glass. Dados, permissões e cálculos preservados.\r\n",
+  "publicNotes": "# Elite 1.12.2 — Anotações\r\n\r\n- Modal de nova anotação e edição ajustado ao padrão Glass atual, com campos e ações consistentes.\r\n- Recolher/expandir cada anotação e todas as anotações encontradas na busca.\r\n- Preferência de visualização salva por usuário neste aparelho, sem alterar o conteúdo das notas.\r\n- Modal e cartões adaptados ao celular.\r\n",
+  "version": "1.12.2",
   "audience": "all",
-  "notes": "# Elite 1.12.1 — Colunas e alinhamentos\r\n\r\n- Cartões dos bancos mais uniformes, com nomes e titulares centralizados e ações agrupadas.\r\n- Grupos das chaves em células alinhadas, com destaque discreto para os selecionados.\r\n- Indicadores e títulos centralizados; tabelas com datas, situações e ações organizadas e valores monetários alinhados à direita.\r\n- Responsividade e leitura dos nomes longos revisadas.\r\n\r\nRefinamento visual do Elite Glass. Dados, permissões e cálculos preservados.\r\n",
-  "sha256": "88b63543069f62852746c3b06530d32ff052c7520d9efe9508cf112aae778412"
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.2/Chaves-Pix-Elite-1.12.2.exe",
+  "sha256": "ebe10a40fb855c37aadae6f317c10a780de5119b1fd24a32be339f221cbc030f",
+  "notes": "# Elite 1.12.2 — Anotações\r\n\r\n- Modal de nova anotação e edição ajustado ao padrão Glass atual, com campos e ações consistentes.\r\n- Recolher/expandir cada anotação e todas as anotações encontradas na busca.\r\n- Preferência de visualização salva por usuário neste aparelho, sem alterar o conteúdo das notas.\r\n- Modal e cartões adaptados ao celular.\r\n",
+  "publishedAt": "2026-12-14T03:04:42Z"
 }
