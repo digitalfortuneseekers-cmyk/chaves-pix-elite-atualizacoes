@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-12-14T02:15:12Z",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.0/Chaves-Pix-Elite-1.12.0.exe",
+  "publishedAt": "2026-12-14T02:36:58Z",
+  "version": "1.12.1",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.1/Chaves-Pix-Elite-1.12.1.exe",
+  "publicNotes": "# Elite 1.12.1 — Colunas e alinhamentos\r\n\r\n- Cartões dos bancos mais uniformes, com nomes e titulares centralizados e ações agrupadas.\r\n- Grupos das chaves em células alinhadas, com destaque discreto para os selecionados.\r\n- Indicadores e títulos centralizados; tabelas com datas, situações e ações organizadas e valores monetários alinhados à direita.\r\n- Responsividade e leitura dos nomes longos revisadas.\r\n\r\nRefinamento visual do Elite Glass. Dados, permissões e cálculos preservados.\r\n",
   "audience": "all",
-  "notes": "# Elite 1.12.0 — Glass\r\n\r\n- Novo acabamento glass no tema escuro: superfícies translúcidas, bordas suaves e detalhes em verde-claro.\r\n- Login, navegação, bancos, indicadores, tabelas, anotações e modais com visual consistente.\r\n- Estados de foco, seleção e leitura de valores com contraste preservado.\r\n- Adaptação ao celular e às preferências de reduzir movimento e transparência.\r\n\r\nAtualização visual. Cadastros, permissões, cálculos, sincronização e controles de saldo permanecem na arquitetura existente.\r\n",
-  "publicNotes": "# Elite 1.12.0 — Glass\r\n\r\n- Novo acabamento glass no tema escuro: superfícies translúcidas, bordas suaves e detalhes em verde-claro.\r\n- Login, navegação, bancos, indicadores, tabelas, anotações e modais com visual consistente.\r\n- Estados de foco, seleção e leitura de valores com contraste preservado.\r\n- Adaptação ao celular e às preferências de reduzir movimento e transparência.\r\n\r\nAtualização visual. Cadastros, permissões, cálculos, sincronização e controles de saldo permanecem na arquitetura existente.\r\n",
-  "version": "1.12.0",
-  "sha256": "edc48990a89ccaa62cd8b48d22181efc0b524e1ae42a722936a051fc2ffce946"
+  "notes": "# Elite 1.12.1 — Colunas e alinhamentos\r\n\r\n- Cartões dos bancos mais uniformes, com nomes e titulares centralizados e ações agrupadas.\r\n- Grupos das chaves em células alinhadas, com destaque discreto para os selecionados.\r\n- Indicadores e títulos centralizados; tabelas com datas, situações e ações organizadas e valores monetários alinhados à direita.\r\n- Responsividade e leitura dos nomes longos revisadas.\r\n\r\nRefinamento visual do Elite Glass. Dados, permissões e cálculos preservados.\r\n",
+  "sha256": "88b63543069f62852746c3b06530d32ff052c7520d9efe9508cf112aae778412"
 }
