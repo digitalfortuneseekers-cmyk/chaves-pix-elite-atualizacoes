@@ -1,6 +1,5 @@
-# Elite 1.12.2 — Anotações
+# Elite 1.12.3 — Identidade dos bancos
 
-- Modal de nova anotação e edição ajustado ao padrão Glass atual, com campos e ações consistentes.
-- Recolher/expandir cada anotação e todas as anotações encontradas na busca.
-- Preferência de visualização salva por usuário neste aparelho, sem alterar o conteúdo das notas.
-- Modal e cartões adaptados ao celular.
+- Logos maiores à esquerda, nome e titular agrupados e cabeçalhos com as cores dos bancos.
+- Ações e botões de seleção organizados, com adaptação ao celular.
+- Cadastros, saldos, chaves e permissões preservados.
