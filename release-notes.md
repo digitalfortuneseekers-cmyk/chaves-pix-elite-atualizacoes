@@ -1,5 +1,6 @@
-# Elite 1.12.3 — Identidade dos bancos
+# Elite 1.12.4 — Transferir saldo
 
-- Logos maiores à esquerda, nome e titular agrupados e cabeçalhos com as cores dos bancos.
-- Ações e botões de seleção organizados, com adaptação ao celular.
-- Cadastros, saldos, chaves e permissões preservados.
+- Botão Transferir saldo entre Informar saldo inicial e Ver extrato.
+- Modal com origem, destino, conta, data e valor.
+- Tudo e Metade preenchem o valor com o saldo disponível da conta selecionada, em centavos.
+- Validação de saldo e destino; transferências atualizam as duas contas sem virar receita ou despesa.
