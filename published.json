@@ -1,9 +1,9 @@
 {
-  "publicNotes": "# Elite 1.12.2 — Anotações\r\n\r\n- Modal de nova anotação e edição ajustado ao padrão Glass atual, com campos e ações consistentes.\r\n- Recolher/expandir cada anotação e todas as anotações encontradas na busca.\r\n- Preferência de visualização salva por usuário neste aparelho, sem alterar o conteúdo das notas.\r\n- Modal e cartões adaptados ao celular.\r\n",
-  "version": "1.12.2",
+  "sha256": "320baab87b617dde819d319d6e552f49f4d227773a24e523b7806ef1b8f97653",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.3/Chaves-Pix-Elite-1.12.3.exe",
+  "publishedAt": "2026-12-16T02:36:36Z",
+  "version": "1.12.3",
+  "publicNotes": "# Elite 1.12.3 — Identidade dos bancos\r\n\r\n- Logos maiores à esquerda, nome e titular agrupados e cabeçalhos com as cores dos bancos.\r\n- Ações e botões de seleção organizados, com adaptação ao celular.\r\n- Cadastros, saldos, chaves e permissões preservados.\r\n",
   "audience": "all",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.2/Chaves-Pix-Elite-1.12.2.exe",
-  "sha256": "ebe10a40fb855c37aadae6f317c10a780de5119b1fd24a32be339f221cbc030f",
-  "notes": "# Elite 1.12.2 — Anotações\r\n\r\n- Modal de nova anotação e edição ajustado ao padrão Glass atual, com campos e ações consistentes.\r\n- Recolher/expandir cada anotação e todas as anotações encontradas na busca.\r\n- Preferência de visualização salva por usuário neste aparelho, sem alterar o conteúdo das notas.\r\n- Modal e cartões adaptados ao celular.\r\n",
-  "publishedAt": "2026-12-14T03:04:42Z"
+  "notes": "# Elite 1.12.3 — Identidade dos bancos\r\n\r\n- Logos maiores à esquerda, nome e titular agrupados e cabeçalhos com as cores dos bancos.\r\n- Ações e botões de seleção organizados, com adaptação ao celular.\r\n- Cadastros, saldos, chaves e permissões preservados.\r\n"
 }
