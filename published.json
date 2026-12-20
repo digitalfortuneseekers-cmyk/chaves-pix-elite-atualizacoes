@@ -1,9 +1,9 @@
 {
-  "version": "1.12.5",
-  "publishedAt": "2026-12-20T23:13:56Z",
-  "publicNotes": "# Elite 1.12.5 - Sele��o de bancos\r\n\r\n- Origem e destino com pesquisa, filtros por titular, favoritos e saldos.\r\n- Atalho Zerar saldo com escolha da conta, confirma��o e hist�rico no extrato.\r\n",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.5/Chaves-Pix-Elite-1.12.5.exe",
-  "sha256": "593a99d7b07ff309726086bde627986af9ef725db1d7eec548f94076543808e5",
-  "notes": "# Elite 1.12.5 - Sele��o de bancos\r\n\r\n- Origem e destino com pesquisa, filtros por titular, favoritos e saldos.\r\n- Atalho Zerar saldo com escolha da conta, confirma��o e hist�rico no extrato.\r\n",
-  "audience": "all"
+  "sha256": "3a93a361d2163d5627ab328899d29ab36b74c8f6e6de522fcd848bd79ffe482a",
+  "publicNotes": "# Elite 1.12.6\r\n\r\n- Nomes padronizados para bancos reconhecidos.\r\n- Seletores com ícones em edição, movimentações e saldo inicial.\r\n",
+  "version": "1.12.6",
+  "audience": "all",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.6/Chaves-Pix-Elite-1.12.6.exe",
+  "publishedAt": "2026-12-20T23:28:54Z",
+  "notes": "# Elite 1.12.6\r\n\r\n- Nomes padronizados para bancos reconhecidos.\r\n- Seletores com ícones em edição, movimentações e saldo inicial.\r\n"
 }
