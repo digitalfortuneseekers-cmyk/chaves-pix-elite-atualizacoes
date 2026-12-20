@@ -1,4 +1,5 @@
-# Elite 1.12.7
+# Elite 1.12.8
 
-- Campo opcional Número da conta ao lado de Titular.
-- Número da conta exibido no card do banco.
+- Várias contas por banco e titular, com números diferentes.
+- Número da conta nos seletores.
+- Mais variações de nomes reconhecidas nos ícones.
