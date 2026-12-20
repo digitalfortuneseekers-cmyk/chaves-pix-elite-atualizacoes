@@ -1,4 +1,4 @@
-# Elite 1.12.6
+# Elite 1.12.7
 
-- Nomes padronizados para bancos reconhecidos.
-- Seletores com ícones em edição, movimentações e saldo inicial.
+- Campo opcional Número da conta ao lado de Titular.
+- Número da conta exibido no card do banco.
