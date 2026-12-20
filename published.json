@@ -1,9 +1,9 @@
 {
-  "sha256": "3a93a361d2163d5627ab328899d29ab36b74c8f6e6de522fcd848bd79ffe482a",
-  "publicNotes": "# Elite 1.12.6\r\n\r\n- Nomes padronizados para bancos reconhecidos.\r\n- Seletores com ícones em edição, movimentações e saldo inicial.\r\n",
-  "version": "1.12.6",
+  "sha256": "b995a0cbb0741fb04c19d37a2498fa3506467f08b502c18be02416a8c49ca323",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.7/Chaves-Pix-Elite-1.12.7.exe",
+  "notes": "# Elite 1.12.7\r\n\r\n- Campo opcional Número da conta ao lado de Titular.\r\n- Número da conta exibido no card do banco.\r\n",
   "audience": "all",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.6/Chaves-Pix-Elite-1.12.6.exe",
-  "publishedAt": "2026-12-20T23:28:54Z",
-  "notes": "# Elite 1.12.6\r\n\r\n- Nomes padronizados para bancos reconhecidos.\r\n- Seletores com ícones em edição, movimentações e saldo inicial.\r\n"
+  "version": "1.12.7",
+  "publicNotes": "# Elite 1.12.7\r\n\r\n- Campo opcional Número da conta ao lado de Titular.\r\n- Número da conta exibido no card do banco.\r\n",
+  "publishedAt": "2026-12-20T23:36:45Z"
 }
