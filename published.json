@@ -1,9 +1,9 @@
 {
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.4/Chaves-Pix-Elite-1.12.4.exe",
-  "notes": "# Elite 1.12.4 — Transferir saldo\r\n\r\n- Botão Transferir saldo entre Informar saldo inicial e Ver extrato.\r\n- Modal com origem, destino, conta, data e valor.\r\n- Tudo e Metade preenchem o valor com o saldo disponível da conta selecionada, em centavos.\r\n- Validação de saldo e destino; transferências atualizam as duas contas sem virar receita ou despesa.\r\n",
-  "audience": "all",
-  "publicNotes": "# Elite 1.12.4 — Transferir saldo\r\n\r\n- Botão Transferir saldo entre Informar saldo inicial e Ver extrato.\r\n- Modal com origem, destino, conta, data e valor.\r\n- Tudo e Metade preenchem o valor com o saldo disponível da conta selecionada, em centavos.\r\n- Validação de saldo e destino; transferências atualizam as duas contas sem virar receita ou despesa.\r\n",
-  "sha256": "05f71c1a10cc7421384d0070fc6067a49aaa94cebb826e98995286fe7e4b4ebd",
-  "publishedAt": "2026-12-16T02:50:53Z",
-  "version": "1.12.4"
+  "version": "1.12.5",
+  "publishedAt": "2026-12-20T23:13:56Z",
+  "publicNotes": "# Elite 1.12.5 - Sele��o de bancos\r\n\r\n- Origem e destino com pesquisa, filtros por titular, favoritos e saldos.\r\n- Atalho Zerar saldo com escolha da conta, confirma��o e hist�rico no extrato.\r\n",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.12.5/Chaves-Pix-Elite-1.12.5.exe",
+  "sha256": "593a99d7b07ff309726086bde627986af9ef725db1d7eec548f94076543808e5",
+  "notes": "# Elite 1.12.5 - Sele��o de bancos\r\n\r\n- Origem e destino com pesquisa, filtros por titular, favoritos e saldos.\r\n- Atalho Zerar saldo com escolha da conta, confirma��o e hist�rico no extrato.\r\n",
+  "audience": "all"
 }
