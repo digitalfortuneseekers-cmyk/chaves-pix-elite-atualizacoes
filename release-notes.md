@@ -1,5 +1,4 @@
-# Elite 1.12.8
+# Elite 1.12.9
 
-- Várias contas por banco e titular, com números diferentes.
-- Número da conta nos seletores.
-- Mais variações de nomes reconhecidas nos ícones.
+- Campo Saldo congelado no ajuste de saldo.
+- Valor congelado por conta, descontado do saldo disponível para transferências.
