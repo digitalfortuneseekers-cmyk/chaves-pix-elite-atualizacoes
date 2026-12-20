@@ -1,6 +1,4 @@
-# Elite 1.12.4 — Transferir saldo
+# Elite 1.12.5 - Sele��o de bancos
 
-- Botão Transferir saldo entre Informar saldo inicial e Ver extrato.
-- Modal com origem, destino, conta, data e valor.
-- Tudo e Metade preenchem o valor com o saldo disponível da conta selecionada, em centavos.
-- Validação de saldo e destino; transferências atualizam as duas contas sem virar receita ou despesa.
+- Origem e destino com pesquisa, filtros por titular, favoritos e saldos.
+- Atalho Zerar saldo com escolha da conta, confirma��o e hist�rico no extrato.
