@@ -1,4 +1,3 @@
-# Elite 1.13.2
+# Elite 1.13.3
 
-- Carteiras Spot, Funding e Futuros com extrato por ativo.
-- Transferência registrada para bancos ou exchanges e ajuste por ativo.
+- Layout revisado dos modais e extrato de exchange conforme as referências.
