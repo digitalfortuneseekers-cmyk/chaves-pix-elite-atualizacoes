@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-12-21T00:25:43Z",
-  "notes": "# Elite 1.13.2\r\n\r\n- Carteiras Spot, Funding e Futuros com extrato por ativo.\r\n- Transferência registrada para bancos ou exchanges e ajuste por ativo.\r\n",
-  "sha256": "300eb18121c0f97a0f79bcbfbf5687e95be72d826f2469c40c4b4a845d3b3fb7",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.2/Chaves-Pix-Elite-1.13.2.exe",
-  "version": "1.13.2",
-  "publicNotes": "# Elite 1.13.2\r\n\r\n- Carteiras Spot, Funding e Futuros com extrato por ativo.\r\n- Transferência registrada para bancos ou exchanges e ajuste por ativo.\r\n",
-  "audience": "all"
+  "publicNotes": "# Elite 1.13.3\r\n\r\n- Layout revisado dos modais e extrato de exchange conforme as referências.\r\n",
+  "sha256": "ceec25166f1f14d0636c7a3c02d8fc7757ff3e471357800c08cafe53a4447db5",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.3/Chaves-Pix-Elite-1.13.3.exe",
+  "audience": "all",
+  "version": "1.13.3",
+  "notes": "# Elite 1.13.3\r\n\r\n- Layout revisado dos modais e extrato de exchange conforme as referências.\r\n",
+  "publishedAt": "2026-12-21T00:57:55Z"
 }
