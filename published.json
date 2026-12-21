@@ -1,9 +1,9 @@
 {
-  "version": "1.13.0",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.0/Chaves-Pix-Elite-1.13.0.exe",
-  "publishedAt": "2026-12-21T00:02:38Z",
-  "notes": "# Elite 1.13.0\r\n\r\n- Cadastro de bancos e exchanges com catálogos separados.\r\n- Busca e abas para contas já cadastradas.\r\n",
-  "publicNotes": "# Elite 1.13.0\r\n\r\n- Cadastro de bancos e exchanges com catálogos separados.\r\n- Busca e abas para contas já cadastradas.\r\n",
-  "sha256": "9a6c43c73efa32439f13f3483ecf00abd11b004b0f89bbe4e534b307144b14f8",
-  "audience": "all"
+  "notes": "# Elite 1.13.1\r\n\r\n- Logos das 16 exchanges nos cards, no cadastro e nos seletores.\r\n",
+  "audience": "all",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.1/Chaves-Pix-Elite-1.13.1.exe",
+  "publicNotes": "# Elite 1.13.1\r\n\r\n- Logos das 16 exchanges nos cards, no cadastro e nos seletores.\r\n",
+  "version": "1.13.1",
+  "sha256": "94a2a26fc9b945bc8dfb4bb470a6a713ce0d800529493fb1f244d7cdf487ac9b",
+  "publishedAt": "2026-12-21T00:10:29Z"
 }
