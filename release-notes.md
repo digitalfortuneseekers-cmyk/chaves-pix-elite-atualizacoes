@@ -1,3 +1,3 @@
-# Elite 1.13.5
+# Elite 1.13.6
 
-- Cofre local para dados de acesso de bancos e exchanges.
+- Marque chaves Pix como inativas para retirá-las das opções de cópia.
