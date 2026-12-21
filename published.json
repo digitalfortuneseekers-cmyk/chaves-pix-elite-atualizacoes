@@ -1,9 +1,9 @@
 {
-  "notes": "# Elite 1.13.4\r\n\r\n- Criptomoedas com nome, símbolo e ícone.\r\n- Cotação por unidade e saldo estimado em USD.\r\n",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.4/Chaves-Pix-Elite-1.13.4.exe",
-  "sha256": "8de94ea088dbe5d7a6cba5e0150985b3b56f68b9c30ce4f8de9088564a079f5d",
   "audience": "all",
-  "publishedAt": "2026-12-21T05:13:43Z",
-  "version": "1.13.4",
-  "publicNotes": "# Elite 1.13.4\r\n\r\n- Criptomoedas com nome, símbolo e ícone.\r\n- Cotação por unidade e saldo estimado em USD.\r\n"
+  "publicNotes": "# Elite 1.13.5\r\n\r\n- Cofre local para dados de acesso de bancos e exchanges.\r\n",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.5/Chaves-Pix-Elite-1.13.5.exe",
+  "sha256": "597b709a21eca602afee44eabf477c4d32847f60e47db9845a685964888f3e6e",
+  "publishedAt": "2026-12-21T05:21:12Z",
+  "notes": "# Elite 1.13.5\r\n\r\n- Cofre local para dados de acesso de bancos e exchanges.\r\n",
+  "version": "1.13.5"
 }
