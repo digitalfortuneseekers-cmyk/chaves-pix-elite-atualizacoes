@@ -1,4 +1,3 @@
-# Elite 1.13.4
+# Elite 1.13.5
 
-- Criptomoedas com nome, símbolo e ícone.
-- Cotação por unidade e saldo estimado em USD.
+- Cofre local para dados de acesso de bancos e exchanges.
