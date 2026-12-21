@@ -1,3 +1,4 @@
-# Elite 1.13.3
+# Elite 1.13.4
 
-- Layout revisado dos modais e extrato de exchange conforme as referências.
+- Criptomoedas com nome, símbolo e ícone.
+- Cotação por unidade e saldo estimado em USD.
