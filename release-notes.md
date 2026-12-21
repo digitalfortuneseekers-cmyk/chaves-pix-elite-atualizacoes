@@ -1,4 +1,3 @@
-# Elite 1.13.0
+# Elite 1.13.1
 
-- Cadastro de bancos e exchanges com catálogos separados.
-- Busca e abas para contas já cadastradas.
+- Logos das 16 exchanges nos cards, no cadastro e nos seletores.
