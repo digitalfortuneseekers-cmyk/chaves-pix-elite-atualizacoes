@@ -1,9 +1,9 @@
 {
+  "publishedAt": "2026-12-21T05:36:58Z",
   "audience": "all",
-  "publicNotes": "# Elite 1.13.5\r\n\r\n- Cofre local para dados de acesso de bancos e exchanges.\r\n",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.5/Chaves-Pix-Elite-1.13.5.exe",
-  "sha256": "597b709a21eca602afee44eabf477c4d32847f60e47db9845a685964888f3e6e",
-  "publishedAt": "2026-12-21T05:21:12Z",
-  "notes": "# Elite 1.13.5\r\n\r\n- Cofre local para dados de acesso de bancos e exchanges.\r\n",
-  "version": "1.13.5"
+  "sha256": "a77045d33c24305a5ea5e1241a4d8f03b23a3570f7848b5b11f31f1a00901662",
+  "version": "1.13.6",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.6/Chaves-Pix-Elite-1.13.6.exe",
+  "notes": "# Elite 1.13.6\r\n\r\n- Marque chaves Pix como inativas para retirá-las das opções de cópia.\r\n",
+  "publicNotes": "# Elite 1.13.6\r\n\r\n- Marque chaves Pix como inativas para retirá-las das opções de cópia.\r\n"
 }
