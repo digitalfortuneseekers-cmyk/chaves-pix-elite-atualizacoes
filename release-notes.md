@@ -1,4 +1,4 @@
-# Elite 1.12.9
+# Elite 1.13.0
 
-- Campo Saldo congelado no ajuste de saldo.
-- Valor congelado por conta, descontado do saldo disponível para transferências.
+- Cadastro de bancos e exchanges com catálogos separados.
+- Busca e abas para contas já cadastradas.
