@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-12-22T04:03:26Z",
+  "publishedAt": "2026-12-22T05:02:47.894Z",
   "audience": "all",
-  "sha256": "58f8d1e2530e380ae3f74cb6c78558ec6df060d6b984a0e45c8f4621dc238f75",
-  "version": "1.13.7",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.7/Chaves-Pix-Elite-1.13.7.exe",
-  "notes": "# Elite 1.13.7\r\n\r\n- Cadastre uma nova chave Pix diretamente na coluna do banco, sem abrir outra janela.\r\n- Identificação automática do tipo, validação de duplicidades e limite de cinco chaves por banco.\r\n- Chaves inativas e grupos existentes preservados.\r\n",
-  "publicNotes": "# Elite 1.13.7\r\n\r\n- Cadastre uma nova chave Pix diretamente na coluna do banco, sem abrir outra janela.\r\n- Identificação automática do tipo, validação de duplicidades e limite de cinco chaves por banco.\r\n- Chaves inativas e grupos existentes preservados.\r\n"
+  "sha256": "e81dfc82b1d1012631791cf805f10e24fcf5943ef05ae3246b5f5b75200ad638",
+  "version": "1.13.8",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.8/Chaves-Pix-Elite-1.13.8.exe",
+  "notes": "# Elite 1.13.8 — Windows\n\n- Cadeado opcional nas anotações, com senha individual ou padrão. O conteúdo é criptografado; o título permanece visível.\n- Corrigida a criação e o reparo de atalhos Windows, inclusive o atalho do Elite já fixado na barra de tarefas.\n- As anotações sem cadeado continuam funcionando normalmente.\n\nImportante: a atualização do site mobile ainda está pendente. Não edite nem exclua por versões anteriores as anotações protegidas. Guarde sua senha: não há recuperação de senha da anotação.\n",
+  "publicNotes": "# Elite 1.13.8 — Windows\n\n- Cadeado opcional nas anotações, com senha individual ou padrão. O conteúdo é criptografado; o título permanece visível.\n- Corrigida a criação e o reparo de atalhos Windows, inclusive o atalho do Elite já fixado na barra de tarefas.\n- As anotações sem cadeado continuam funcionando normalmente.\n\nImportante: a atualização do site mobile ainda está pendente. Não edite nem exclua por versões anteriores as anotações protegidas. Guarde sua senha: não há recuperação de senha da anotação.\n"
 }
