@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-12-21T05:36:58Z",
+  "publishedAt": "2026-12-22T04:03:26Z",
   "audience": "all",
-  "sha256": "a77045d33c24305a5ea5e1241a4d8f03b23a3570f7848b5b11f31f1a00901662",
-  "version": "1.13.6",
-  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.6/Chaves-Pix-Elite-1.13.6.exe",
-  "notes": "# Elite 1.13.6\r\n\r\n- Marque chaves Pix como inativas para retirá-las das opções de cópia.\r\n",
-  "publicNotes": "# Elite 1.13.6\r\n\r\n- Marque chaves Pix como inativas para retirá-las das opções de cópia.\r\n"
+  "sha256": "58f8d1e2530e380ae3f74cb6c78558ec6df060d6b984a0e45c8f4621dc238f75",
+  "version": "1.13.7",
+  "downloadUrl": "https://github.com/digitalfortuneseekers-cmyk/chaves-pix-elite-atualizacoes/releases/download/v1.13.7/Chaves-Pix-Elite-1.13.7.exe",
+  "notes": "# Elite 1.13.7\r\n\r\n- Cadastre uma nova chave Pix diretamente na coluna do banco, sem abrir outra janela.\r\n- Identificação automática do tipo, validação de duplicidades e limite de cinco chaves por banco.\r\n- Chaves inativas e grupos existentes preservados.\r\n",
+  "publicNotes": "# Elite 1.13.7\r\n\r\n- Cadastre uma nova chave Pix diretamente na coluna do banco, sem abrir outra janela.\r\n- Identificação automática do tipo, validação de duplicidades e limite de cinco chaves por banco.\r\n- Chaves inativas e grupos existentes preservados.\r\n"
 }
