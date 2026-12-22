@@ -1,5 +1,10 @@
 $ErrorActionPreference = 'Stop'
 $meta = Get-Content release.json -Raw -Encoding UTF8 | ConvertFrom-Json
+$site = 'https://elite-financeiro-mobile.humorouseave4.chatgpt.site'
+if ($meta.website -ne $site) { throw 'Canal mobile inesperado.' }
+$mobile = Invoke-RestMethod -Uri ($site + '/version.json?t=' + [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()) -TimeoutSec 30 -Headers @{'Cache-Control'='no-cache'}
+if ($mobile.version -ne $meta.version) { throw ('Publicacao bloqueada: mobile ' + $mobile.version + ' nao acompanha Windows ' + $meta.version) }
+Write-Output ('Paridade do mobile confirmada: ' + $mobile.version)
 $repo = $env:CHANNEL_REPOSITORY
 if (!$repo -or $repo -notmatch '^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$') { throw 'Repositorio invalido.' }
 $audience = if ($meta.audience) { $meta.audience } else { 'all' }

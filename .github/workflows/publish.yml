@@ -31,6 +31,16 @@ jobs:
           if ((Get-Item -LiteralPath $binary).VersionInfo.ProductVersion -ne $meta.version) {
             throw 'A versão do executável não corresponde à publicação.'
           }
+      - name: Conferir publicação mobile pareada
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $meta = Get-Content release.json -Raw -Encoding UTF8 | ConvertFrom-Json
+          $site = 'https://elite-financeiro-mobile.humorouseave4.chatgpt.site'
+          if ($meta.website -ne $site) { throw 'Canal mobile inesperado.' }
+          $mobile = Invoke-RestMethod -Uri ($site + '/version.json?t=' + [DateTimeOffset]::UtcNow.ToUnixTimeMilliseconds()) -TimeoutSec 30 -Headers @{'Cache-Control'='no-cache'}
+          if ($mobile.version -ne $meta.version) { throw ('Publicacao bloqueada: mobile ' + $mobile.version + ' nao acompanha Windows ' + $meta.version) }
+          Write-Output ('Paridade do mobile confirmada: ' + $mobile.version)
       - name: Publicar Release oficial
         shell: pwsh
         env:
